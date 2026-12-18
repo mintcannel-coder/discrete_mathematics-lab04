@@ -1,0 +1,13 @@
+# Demo scenario: each command is executed independently
+parse "x^3+2*x"
+diff "x^3+2*x" x
+eval "x^2+y" x=3 y=2
+coeff bernoulli 0
+coeff bernoulli 2
+coeff bernoulli 4
+coeff harmonic 1
+coeff harmonic 5
+zeta2 1 0.000001
+zeta2 2 0.000001
+zeta3 0.0001
+validate
